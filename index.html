@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!--Defines HTML5 document-->
+<html lang="en">
+
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+    <!-- Makes the website responsive on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Page title shown in browser tab -->
+    <title>Padathi Tailoring Service</title>
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+     <!-- Google Fonts preconnection for faster loading -->
+     <!-- Google Fonts used in the website -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<!-- Header section -->
+ <header> 
+    <!-- Logo image -->     
+    <img src="images/Screenshot 2026-02-09 183726.png" alt="logo">
+    <!-- Website name -->    
+    <h1 class="logo">Padathi</h1>
+    <!-- Navigation menu -->
+    <nav>
+        <!-- Navigation links -->
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Measurements</a></li>
+            <li><a href="#">Order</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+ </header>
+<!--  Main content -->
+ <main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Intro section with call-to-action -->
+        <h2>Perfect Fit. Just a Click Away.</h2>
+        <p>Perfect fitting dresses stitched just for you</p>
+        <button class="cta">Book Stitching</button>
+    </section>
+
+    <!-- Services Section -->
+    <!-- Displays tailoring services offered -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-box">
+            <h3>Men Tailoring</h3>
+            <p>Shirts, Pants, Suits</p>
+        </div>
+        <div class="service-box">
+            <h3>Women Tailoring</h3>
+            <p>Blouse, Churidar, Gown</p>
+        </div>
+        <div class="service-box">
+            <h3>Kids Tailoring</h3>
+            <p>All types of kids wear</p>
+        </div>
+    </section>
+
+    <!-- Order Form -->
+    <!-- Allows users to place tailoring orders -->
+    <section class="order">
+        <h2>Place Your Order</h2>
+        <!-- Order submission form -->
+        <form>
+            <!-- Customer name input -->
+            <input type="text" placeholder="Your Name" required>
+            <!-- Phone number input -->
+            <input type="tel" placeholder="Phone Number" required>
+            <!-- Email address input -->
+            <input type="email" placeholder="Email Address" required>
+            <!-- Dress type selection -->
+            <select required>
+                <option value="">Select Dress Type</option>
+                <option>Mens wear</option>
+                <option>Womens wear</option>
+                <option>Kids Wear</option>
+            </select>
+            <!-- Measurement details -->
+            <textarea placeholder="Enter Measurements"></textarea>
+            <!-- Submit button -->
+            <button type="submit">Submit Order</button>
+        </form>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <!-- Contains copyright information -->
+    <footer>
+        <p>© 2026 E-Tailor. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

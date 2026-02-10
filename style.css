@@ -1,0 +1,267 @@
+/* Global Reset */
+/* Removes default browser spacing and sets common font */
+* {
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box;/* Includes padding & border in element width */
+    font-family: "Lobster Two", sans-serif;
+  }
+
+/* Header */
+/* Main header container */
+header {
+         display: flex; /* Aligns items horizontally */
+         justify-content: space-between; /* Space between logo and navigation */
+         align-items: center;/* Vertically centers items */
+         background-color: hwb(313 14% 70%);
+         padding: 15px 40px;
+       }
+
+/* Logo image size */
+img {
+     height:100px;
+     width:200px;
+    }
+
+/* Website name text */
+.logo {
+       color: #dac1bd;
+      }
+
+/* Navigation list */
+nav ul {
+        list-style: none; /* Removes bullets */
+        display: flex; /* Aligns menu items horizontally */
+       }
+       
+/* Space between navigation items */
+nav ul li {
+           margin-left: 20px;
+          }
+
+/* Navigation links */
+nav ul li a {
+             color: white;
+             text-decoration: none;/* Removes underline */
+             transition: color 0.3s;/* Smooth hover effect */
+            }
+
+/* Hover effect for navigation links */
+nav ul li a:hover {
+                    color: #ff6347;
+                  }
+
+/* Hero Section */
+/* Main banner section */
+.hero {
+       text-align: center;
+       padding: 80px 20px;
+       background-size: cover;/* Image covers entire section */
+       height:500px;
+       animation: hero 6s infinite ,heroText 6s infinite; /* Background image + text color animation */
+       font-weight:bolder;
+      }
+
+/* Background image slideshow animation */  
+@keyframes hero{
+    0% {
+        background-image: url('images/etailor\ 1.jpeg');
+       }
+    60% {
+         background-image: url('images/etailor2.jpg');
+        }
+    100% {
+          background-image: url('images/tailor3.jpg');
+         }
+}
+
+/* Text color animation inside hero section */
+@keyframes heroText {
+    0% {
+        color: lch(6.07% 0.9 19.29);
+       }
+    60% {
+        color: hwb(300 89% 10%);
+        }
+    100% {
+        color: lch(40.47% 65.68 338.47);
+         }
+}
+
+/* Hero heading */
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Hero button styling */
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background-color: hsl(203, 94%, 60%);
+    color: white;
+    cursor: pointer;
+}
+
+/* Hero button hover effect */
+.hero button:hover {
+    background-color: #ff6347;
+}
+
+/* Services */
+.services {
+    padding: 50px;
+    text-align: center;
+    background-color: hwb(298 12% 78%);
+}
+
+/* Services heading */
+.services h2{
+    color: #dac1bd;
+}
+
+/* Individual service card */
+.service-box {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    padding: 20px;
+    background-color: #dac1bd;
+    box-shadow: 0 4px 8px rgba(246, 240, 240, 0.941);
+    transition: transform 0.3s;
+}
+
+/* Service card hover effect */
+.service-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Order Section */
+.order {
+    padding: 50px;
+    background-color: oklch(33.932% 0.08629 335.259);
+    text-align: center;
+}
+
+/* Order section heading */
+.order h2{
+    color:white;
+}
+
+/* Form container */
+form {
+    max-width: 400px;/* Limits form width */
+    margin: auto;/* Centers the form */
+
+}
+
+/* Common styles for form fields */
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Submit button */
+form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: hsl(305, 37%, 30%);
+    color: white;
+}
+
+/* Submit button hover */
+form button:hover {
+    background-color: #ff6347;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: hsl(304, 22%, 36%);
+    color: white;
+}
+
+/* Mobile view */
+/* Styles for screens up to 600px */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column; /* Stack items vertically */
+    padding: 10px 20px;
+  }
+  img {
+    height: 70px;
+    width: 140px;
+  }
+  nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+  .hero {
+    height: 380px;
+    padding: 50px 15px;
+  }
+  .hero h2 {
+    font-size: 24px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .hero button {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+  .service-box {
+    width: 90%;
+    margin: 15px auto;
+  }
+  form {
+    width: 90%;
+  }
+}
+
+/* Tablet View */
+/* Styles for screens between 601px and 900px */
+@media (min-width: 601px) and (max-width: 900px) {
+  header {
+    padding: 12px 25px;
+  }
+  img {
+    height: 80px;
+    width: 160px;
+  }
+  .hero {
+    height: 450px;
+  }
+  .hero h2 {
+    font-size: 30px;
+  }
+  .service-box {
+    width: 45%;
+  }
+  form {
+    width: 80%;
+  }
+}
+
+/* Large View */
+/* Styles for screens wider than 1200px */
+@media (min-width: 1200px) {
+  .hero h2 {
+    font-size: 42px;
+  }
+  .hero p {
+    font-size: 18px;
+  }
+  .service-box {
+    width: 280px;
+  }
+}
